@@ -1,6 +1,6 @@
 # A Mente Macabra de Poe
 ## Estudos Literários com IA — Desafio DIO
-
+video: https://notebook.google.com/notebook/c52e5408-b2dd-4e39-a61a-4b451c918b0a
 Projeto de estudos literários desenvolvido a partir de um notebook no Gemini Notebook, dedicado à vida, à obra e ao imaginário literário de **Edgar Allan Poe**.
 
 > **Status:** notebook criado e vídeo de apresentação produzido. A curadoria final das fontes, os testes com citações e a validação do compartilhamento ainda devem ser registrados antes da entrega.
